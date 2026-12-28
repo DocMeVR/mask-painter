@@ -62,4 +62,4 @@ Nothing on your avatar changes while you paint. The overlay is drawn by the wind
 
 ## License
 
-MIT. See `LICENSE.md`.
+MIT. You may use it, change it and build on it, also in something you sell. Keep the copyright notice with it, that is the credit to DocMe (https://github.com/DocMeVR). The full text is in `LICENSE.md`.

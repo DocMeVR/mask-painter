@@ -5,7 +5,8 @@ namespace DocMe.MaskPainter.Editor
 {
     /// <summary>
     /// The painter's own undo steps: for each fill or stroke, the rectangles it changed (a stroke keeps one per tile it
-    /// reached) with every channel's bytes before and after, and the channel it was painted in. Unity's Undo only records a step number on a small object, so Ctrl+Z
+    /// reached) with every channel's bytes before and after, and the channel it was painted in. Unity's Undo only
+    /// records a step number on a small object, so Ctrl+Z
     /// never copies the whole mask. Positions count steps; the history starts at the number Unity's Undo holds now, so
     /// steps stay in line with it.
     /// </summary>

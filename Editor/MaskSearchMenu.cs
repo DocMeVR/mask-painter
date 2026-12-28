@@ -87,7 +87,10 @@ namespace DocMe.MaskPainter.Editor
         string[] notes;
         Action showPlaceholder;
         int selected = -1;
-        /// <summary>Whether the pointer went down inside the card: a release on a row picks it only then, never the release of the press that opened the menu.</summary>
+        /// <summary>
+        /// Whether the pointer went down inside the card: a release on a row picks it only then, never the release of
+        /// the press that opened the menu.
+        /// </summary>
         bool pressedInside;
         bool closed, focusCheckPending;
 
@@ -195,7 +198,10 @@ namespace DocMe.MaskPainter.Editor
             return new string(chars);
         }
 
-        /// <summary>Every item but the headings, each with the heading over it. Greyed items are found too, so a search says why one cannot be picked.</summary>
+        /// <summary>
+        /// Every item but the headings, each with the heading over it. Greyed items are found too, so a search says why
+        /// one cannot be picked.
+        /// </summary>
         static Entry[] BuildIndex(Item[] source)
         {
             var entries = new List<Entry>();
@@ -264,7 +270,10 @@ namespace DocMe.MaskPainter.Editor
             Filter(text);
         }
 
-        /// <summary>Every item whose name or search text holds the typed text, whatever the case, in the groups' order. An empty field shows every group again.</summary>
+        /// <summary>
+        /// Every item whose name or search text holds the typed text, whatever the case, in the groups' order. An empty
+        /// field shows every group again.
+        /// </summary>
         void Filter(string text)
         {
             if (closed) return;

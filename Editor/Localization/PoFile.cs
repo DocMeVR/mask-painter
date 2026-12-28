@@ -82,7 +82,10 @@ namespace DocMe.MaskPainter.Editor
                 Add(entry);
         }
 
-        /// <summary>The text of a file's bytes in UTF-8, without its byte order mark; null, with the reason, when the bytes are UTF-16 or not valid UTF-8.</summary>
+        /// <summary>
+        /// The text of a file's bytes in UTF-8, without its byte order mark; null, with the reason, when the bytes are
+        /// UTF-16 or not valid UTF-8.
+        /// </summary>
         public static string Decode(byte[] bytes, out string error)
         {
             error = null;

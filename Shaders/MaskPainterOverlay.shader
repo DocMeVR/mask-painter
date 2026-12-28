@@ -1,10 +1,10 @@
-// Draws the mask being painted over the model in the Scene view. Overlay (_Mode 0): the painted channel (_Channel 0 to
-// 3 for red, green, blue, alpha) in its tint, black parts slightly darkened. Every channel (_Every 1): red, green and blue
-// over the model as the colours they are. Mask only (_Mode 1): the painted channel's greys, unlit and opaque. The piece
-// under the mouse is lighter. Pass 0 draws parts that are covered (by clothes, say) faintly, so painting under clothes
-// stays visible; pass 1 draws the visible parts. Pass 2 draws the window's UV view: the mask as a flat picture with the
-// UV layout's lines (_Wire) and a ring at the mouse (_HoverUv). Only the Mask Painter window draws it, never a material
-// on the avatar.
+// Draws the mask being painted over the model in the Scene view, never a material on the avatar.
+//   _Mode 0   the painted channel (_Channel 0 to 3 for red, green, blue, alpha) in its tint; _Every 1 shows red, green and
+//             blue as the colours they are
+//   _Mode 1   the painted channel's greys, unlit and opaque
+//   Pass 0    covered parts, faint, so painting under clothes stays visible
+//   Pass 1    visible parts
+//   Pass 2    the window's UV view, with the UV layout's lines (_Wire) and a ring at the mouse (_HoverUv)
 Shader "Hidden/DocMe/MaskPainter/Overlay"
 {
     Properties

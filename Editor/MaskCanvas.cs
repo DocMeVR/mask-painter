@@ -997,7 +997,10 @@ namespace DocMe.MaskPainter.Editor
             hitCount++;
         }
 
-        /// <summary>The distance from point to the nearest piece of the line through the first count points of path (to the point itself when it is one).</summary>
+        /// <summary>
+        /// The distance from point to the nearest piece of the line through the first count points of path (to the
+        /// point itself when it is one).
+        /// </summary>
         static float DistanceToPath(Vector3 point, Vector3[] path, int count)
         {
             if (count == 1) return Vector3.Distance(point, path[0]);
