@@ -1,10 +1,5 @@
-/* DocMe theme for UI Toolkit editor views (Unity 2022.3). Copy this file next to a tool's view as <Tool>.uss and add
-   the tool's own rules below the marked line. Base: AvatarDoc's values (Packages/dev.docme.avatar-doctor/Editor/UI/
-   AvatarDoctor.uss); text sizes, message rows, checklists and section heads from Skin Touch (Assets/DocMe/SkinTouch/
-   Editor/SkinTouchInspector.uss, 2026-10-28), the newest DocMe view; the search menu from Skin Touch's bone picker
-   (2026-10-29), the switch row from Skin Touch's Pressed by (2026-10-30, joined like a segmented choice). A sheet added to a root styles only that root's
-   subtree, so two tools using these class names never affect each other. The C# adds docme-root, and docme-light when
-   !EditorGUIUtility.isProSkin. */
+/* The look all DocMe editor windows share. A sheet added to a root styles only what is below that root, so two tools
+   with the same class names never affect each other. The C# adds docme-root, and docme-light for Unity's light theme. */
 
 .docme-root { --docme-accent: #3FC9A8; --docme-accent-fg: #0F1F1A; --docme-warn: #E0A83A; --docme-error: #E5645A; --docme-muted: rgba(255, 255, 255, 0.72); --docme-faint: rgba(255, 255, 255, 0.5); --docme-panel: rgba(255, 255, 255, 0.04); --docme-field: rgba(0, 0, 0, 0.25); --docme-border: rgba(0, 0, 0, 0.35); --docme-selection: rgba(63, 201, 168, 0.16); --docme-info-soft: rgba(255, 255, 255, 0.05); --docme-warn-soft: rgba(224, 168, 58, 0.12); --docme-error-soft: rgba(229, 100, 90, 0.13); padding: 4px 0; }
 .docme-root.docme-light { --docme-accent: #128A6E; --docme-accent-fg: #FFFFFF; --docme-warn: #B7791F; --docme-error: #C4463C; --docme-muted: rgba(0, 0, 0, 0.72); --docme-faint: rgba(0, 0, 0, 0.5); --docme-panel: rgba(255, 255, 255, 0.35); --docme-field: rgba(255, 255, 255, 0.55); --docme-border: rgba(0, 0, 0, 0.2); --docme-selection: rgba(18, 138, 110, 0.16); --docme-info-soft: rgba(0, 0, 0, 0.05); --docme-warn-soft: rgba(183, 121, 31, 0.14); --docme-error-soft: rgba(196, 70, 60, 0.13); }
@@ -67,7 +62,7 @@
 .docme-message-body > .docme-button { align-self: flex-start; margin: 2px 0 2px 0; }
 
 /* Checklist: the count as a link-coloured line (no fold-out arrow), the names under it hidden until it or its message
-   is clicked, one row per name, a tick when done (Skin Touch, 2026-10-29) */
+   is clicked, one row per name, a tick when done */
 .docme-list { margin: 2px 0 4px 0; }
 .docme-list-title { align-self: flex-start; margin: 0; padding: 0; font-size: 12px; color: var(--docme-accent); cursor: link; }
 .docme-list-title:hover { opacity: 0.8; }
@@ -84,8 +79,8 @@
 .docme-seg { flex-direction: row; height: 20px; border-width: 1px; border-color: var(--docme-border); border-radius: 3px; overflow: hidden; }
 .docme-root .unity-button.docme-seg-item { flex-grow: 1; flex-shrink: 1; min-width: 20px; margin: 0; padding: 2px 8px; border-width: 0; border-radius: 0; font-size: 11.5px; -unity-text-align: middle-center; }
 .docme-root .unity-button.docme-seg-item.docme-seg-on { background-color: var(--docme-accent); color: var(--docme-accent-fg); -unity-font-style: bold; }
-/* Independent on/off switches side by side (Skin Touch's Pressed by: Hands, Heads, Feet, Custom; 2026-10-30): joined in
-   one box like a docme-seg (the user's pick, 2026-10-30), a thin line between switches, each accent and bold while on.
+/* Independent on/off switches side by side, joined in one box like a docme-seg: a thin line between switches, each
+   accent and bold while on.
    Any number can be on; one choice of 2 to 4 is a docme-seg. The C# marks the last switch docme-switch-last. */
 .docme-switches { flex-direction: row; height: 20px; margin: 2px 0 0 0; border-width: 1px; border-color: var(--docme-border); border-radius: 3px; overflow: hidden; }
 .docme-root .unity-button.docme-switch { flex-grow: 1; flex-shrink: 0; flex-direction: row; align-items: center; justify-content: center; margin: 0; padding: 0 8px; border-width: 0; border-right-width: 1px; border-color: var(--docme-border); border-radius: 0; }
@@ -127,7 +122,7 @@
 .docme-menu-header { height: 22px; justify-content: flex-end; padding: 4px 8px 2px 8px; }
 .docme-menu-header-text { font-size: 10px; margin: 0; padding: 0; -unity-font-style: bold; letter-spacing: 1px; color: var(--docme-muted); }
 
-/* ---- tool rules below: prefix them with the tool's short name (docme-st-, docme-mp-) ---- */
+/* Rules of this tool only. Their names start with docme-mp-. */
 .docme-mp-window { padding: 4px 6px 8px 6px; }
 .docme-mp-panel { min-width: 290px; max-width: 340px; padding: 2px 2px 4px 2px; }
 .docme-root .unity-button.docme-mp-button { margin: 0 4px 0 0; flex-shrink: 0; }
